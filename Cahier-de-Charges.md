@@ -14,13 +14,15 @@ L'objectif de Park Mètre est de créer un système de gestion de parking effica
 
 ## 4. Intervenants
 Développeurs : [Liste des Développeurs : G2L2-8]
+
 Designer Graphique : G2L2-8
 
 ## 5. Cible / Utilisateurs
-•	Résidents de l'immeuble (pour les locations annuelles et journalières)
-•	Clients occasionnels cherchant un stationnement temporaire
-•	Propriétaires de commerces de réparation/vente de voitures
-•	Personnes handicapées
+
+* 	Résidents de l'immeuble (pour les locations annuelles et journalières)
+* 	Clients occasionnels cherchant un stationnement temporaire
+* 	Propriétaires de commerces de réparation/vente de voitures
+* 	Personnes handicapées
 
 ## 6. Demandes Fonctionnelles
 Le système devra inclure, mais sans s'y limiter, les fonctionnalités suivantes :
