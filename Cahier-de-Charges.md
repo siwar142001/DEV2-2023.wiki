@@ -20,8 +20,11 @@ Designer Graphique : G2L2-8
 ## 5. Cible / Utilisateurs
 
 * 	Résidents de l'immeuble (pour les locations annuelles et journalières)
+
 * 	Clients occasionnels cherchant un stationnement temporaire
+
 * 	Propriétaires de commerces de réparation/vente de voitures
+
 * 	Personnes handicapées
 
 ## 6. Demandes Fonctionnelles
