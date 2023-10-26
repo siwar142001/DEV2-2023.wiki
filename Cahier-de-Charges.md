@@ -7,15 +7,15 @@ Nom du Client : Park Mètre
 Contact : [j.noel@ephec.be](mailto:j.noel@ephec.be)
 
 ## 2. Présentation du Projet
-Park Mètre souhaite développer un système de gestion de parking pour un parking composé de 4 étages situé sous un immeuble. Le système devra permettre la gestion des places de stationnement pour différents types de véhicules (voitures, motos, bateaux, remorques) et proposer un système de tarification pour la location de ces places. De plus, le système devra inclure des fonctionnalités pour les résidents de l'immeuble, les clients occasionnels, et les propriétaires de commerces de réparation/vente de voitures.
+Park Mètre souhaite développer un système de gestion de parking pour un parking composé de 4 étages situé sous un immeuble. Le système devra permettre la gestion des places de stationnement pour différents types de véhicules (voitures, motos, bateaux, remorques) et proposer un système de tarification pour la location de ces places. De plus, le système devra inclure des fonctionnalités pour les clients occasionnels, et le propriétaire, pour son commerce de réparation/vente de voitures.
 
 ## 3. Objectif du Client
 L'objectif de Park Mètre est de créer un système de gestion de parking efficace et convivial qui permettra de maximiser l'utilisation de l'espace de stationnement tout en générant des revenus supplémentaires grâce à la location des places de parking. Le client souhaite également améliorer la satisfaction des résidents et des visiteurs en offrant un service de qualité.
 
 ## 4. Intervenants
-Développeurs : [Liste des Développeurs : G2L2-8]
+Développeurs : [Liste des Développeurs : 2TL2-7]
 
-Designer Graphique : G2L2-8
+Designer Graphique : 2TL2-7
 
 ## 5. Cible / Utilisateurs
 
