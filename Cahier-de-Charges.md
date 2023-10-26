@@ -6,6 +6,8 @@ Nom du Client : Park Mètre
 
 Contact : [j.noel@ephec.be](mailto:j.noel@ephec.be)
 
+Mr Park Mètre, indépendant, est propriétaire de plusieurs parkings en Belgique et d’un garage de réparation et vente de voiture.
+
 ## 2. Présentation du Projet
 Park Mètre souhaite développer un système de gestion de parking pour un parking composé de 4 étages situé sous un immeuble. Le système devra permettre la gestion des places de stationnement pour différents types de véhicules (voitures, motos, bateaux, remorques) et proposer un système de tarification pour la location de ces places. De plus, le système devra inclure des fonctionnalités pour les clients occasionnels, et le propriétaire, pour son commerce de réparation/vente de voitures.
 
