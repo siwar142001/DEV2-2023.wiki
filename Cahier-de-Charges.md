@@ -57,4 +57,4 @@ Le projet devra être réalisé dans un délai de 2 mois. Un calendrier détaill
 
 
 ## 11. Prototype / MVP
-Le client demande la création d'un prototype ou d'un Minimum Viable Product (MVP) dans un délai de 3 jours. Le MVP devra inclure les fonctionnalités essentielles du système pour une première phase de test et de feedback.
+Le client demande la création d'un prototype ou d'un Minimum Viable Product (MVP) dans un délai de 15 jours. Le MVP devra inclure les fonctionnalités essentielles du système pour une première phase de test et de feedback.
