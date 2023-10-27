@@ -58,3 +58,5 @@ Le projet devra être réalisé dans un délai de 2 mois. Un calendrier détaill
 
 ## 11. Prototype / MVP
 Le client demande la création d'un prototype ou d'un Minimum Viable Product (MVP) dans un délai de 15 jours. Le MVP devra inclure les fonctionnalités essentielles du système pour une première phase de test et de feedback.
+
+Le MVP (Minimum Viable Product) pour ce projet de gestion de parking consistera en une version initiale, qui permettra de créer système fonctionnel pour identifier les places de stationnement libres ou occupées sur un seul niveau. Cette version minimale permettra de mettre en place un système fonctionnel de gestion de parking tout en restant concentrée sur les besoins fondamentaux du client, tout en ouvrant la voie à des améliorations futures basées sur les retours d'utilisateurs réels.
