@@ -31,15 +31,16 @@ Designer Graphique : 2TL2-7
 
 ## 6. Demandes Fonctionnelles
 Le système devra inclure, mais sans s'y limiter, les fonctionnalités suivantes :
-1.	Gestion des emplacements de parking sur les 4 niveaux
-2.	Tarification pour la location de places
-3.	Suivi du temps de stationnement pour le parking tickets
-4.	Réservation de places de parking
-5.	Emplacements handicapés dédiés
-6.	Gestion des paiements
-7.	Contrôles d'accès
-8.	Notifications aux utilisateurs
-9.	Gestion des rapports
+1.	Le système doit permettre de répertorier et de gérer tous les emplacements de parking disponibles sur les 4 niveaux du parking. Le système doit fournir des informations sur la disponibilité de chaque emplacement, indiquant s'ils sont occupés ou disponibles.
+2.	Il doit permettre de définir et d'appliquer des tarifs de stationnement pour chaque emplacement de parking en fonction de différents critères, tels que la durée de stationnement, la période de la journée, les tarifs spéciaux, etc.
+3.	Il doit enregistrer et suivre le temps de stationnement pour chaque véhicule qui entre dans le parking et doit générer des tickets de stationnement avec des informations sur l'heure d'entrée et de sortie, ainsi que le coût total.
+4.	Les utilisateurs doivent avoir la possibilité de réserver des places de parking à l'avance via l'application ou sur place. Le système doit permettre de réserver des places spécifiques ou d'attribuer automatiquement des emplacements disponibles.
+5.	Le système doit prendre en compte les emplacements réservés aux conducteurs handicapés conformément à la réglementation en vigueur. Ces emplacements doivent être clairement identifiés et gérés pour garantir l'accès aux personnes handicapées.
+6.	Il doit prendre en charge plusieurs modes de paiement, tels que espèces, cartes de crédit, applications mobiles, etc. et il doit aussi générer des reçus ou des confirmations de paiement pour les utilisateurs.
+7.	Le système doit mettre en place des contrôles d'accès pour garantir que seuls les véhicules autorisés peuvent entrer dans le parking. Cela peut inclure l'utilisation de barrières, de cartes d'accès, de codes QR, ou d'autres dispositifs de sécurité.
+8.	Le système doit envoyer des notifications aux utilisateurs pour informer des disponibilités de stationnement, des confirmations de réservation, des rappels de paiement, etc. Ces notifications peuvent être envoyées par SMS, e-mail ou via une application mobile.
+9.	Il doit générer des rapports détaillés sur l'utilisation du parking, les revenus générés, la fréquentation, etc. Ces rapports sont essentiels pour la gestion du parking et peuvent aider à prendre des décisions éclairées.
+
 
 ## 7. Contraintes
 Le système devra être conforme à la législation en vigueur en matière de stationnement et d'accessibilité aux personnes handicapées.
@@ -53,7 +54,17 @@ Le client souhaite une interface utilisateur conviviale, avec une charte graphiq
 Le client a alloué une enveloppe budgétaire de 18 000€ pour ce projet. Des ressources supplémentaires pourraient être allouées si des fonctionnalités ou des besoins spécifiques sont identifiés en cours de développement.
 
 ## 10. Planification
-Le projet devra être réalisé dans un délai de 2 mois. Un calendrier détaillé, incluant les jalons importants, sera élaboré en collaboration avec l'équipe de développement.
+Le projet devra être réalisé dans un délai de 2 mois. Un calendrier détaillé, incluant les jalons importants, sera élaboré en collaboration avec l'équipe de développement.   
+**Mois 1 :**   
+Semaine 1-2 : Réunion de lancement du projet   
+Semaine 3-4 : Conception et planification détaillée   
+Semaine 5 : Approbation du cahier des charges      
+**Mois 2 :**   
+Semaine 1-2 : Développement   
+Semaine 3-4 : Test et débogage et Tests finaux et validation   
+Semaine 5 : Mise en production   
+Fin :  Clôture du projet   
+
 
 
 ## 11. Prototype / MVP
