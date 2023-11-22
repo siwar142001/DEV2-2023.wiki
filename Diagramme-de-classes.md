@@ -1,8 +1,9 @@
-Ce diagramme de classes fournit une vue structurée des principales entités du système et de leurs interactions. Il servira de base solide pour le développement du système de gestion de parking en assurant une modélisation claire des objets et de leurs relations.
-
-
 
 ![DiagrammeDeClassesParking](https://github.com/siwar142001/DEV2-2023/assets/72788299/71187599-696e-498c-b161-e7bd6e57a0df)
+
+
+
+Ce diagramme de classes fournit une vue structurée des principales entités du système et de leurs interactions. Il servira de base solide pour le développement du système de gestion de parking en assurant une modélisation claire des objets et de leurs relations.
 
 
 
@@ -30,4 +31,74 @@ Un rapport peut être lié à plusieurs parkings, mais chaque parking a au plus 
 
 ### Description: 
 Un véhicule est associé à un seul parking. Si le parking est supprimé, le véhicule peut toujours exister indépendamment. La suppression du parking ne nécessite pas la suppression du véhicule.
+
+# Explication des classes utilisées : 
+
+## 1. Class Parking
+
+### Attributs :
+
+* capacité: Indique le nombre total de places disponibles dans le parking.
+
+* taux d’occupation: Représente le pourcentage d'emplacements occupés dans le parking.
+
+* tarif: Définit le coût associé à la location d'une place de parking.
+
+### Méthodes :
+
+* consulter_disponibilités(): Permet de vérifier la disponibilité des places de parking dans le parking.
+
+* réserver_place(): Gère le processus de réservation d'une place de parking.
+
+* effectuer_payement(): Gère le processus de paiement pour la location d'une place de parking.
+
+## 2. Class Vehicule
+
+### Attributs :
+
+* immatriculations: Représente l'immatriculation du véhicule.
+
+* type de vehicule: Indique le type de véhicule (voiture, moto, bateau, remorque, etc.).
+
+### Méthodes :
+
+* enregister_entrée(): Enregistre l'entrée d'un véhicule dans le parking.
+
+* enregister_sorti(): Enregistre la sortie d'un véhicule du parking.
+
+## 3. Class Emplacement
+### Attributs :
+
+* numéro de place: Identifie de manière unique chaque emplacement de parking.
+
+* type d’emplacement: Spécifie le type de l'emplacement (handicapé ou non handicapé).
+
+* disponibilité: Un attribut de type booléen indiquant si l'emplacement est disponible ou non.
+
+### Méthodes :
+
+* occuper_place(): Marque l'emplacement comme occupé.
+
+* libérer_place(): Libère l'emplacement, le rendant disponible.
+
+## 4. Class Rapport
+
+### Attributs :
+
+* date: Indique la date à laquelle le rapport est généré.
+
+* données: Contient les informations nécessaires pour générer le rapport.
+
+### Méthodes :
+
+* générer_rapport(): Génère un rapport en fonction des données actuelles du système.
+
+* consulter_rapport(): Permet de consulter les rapports générés précédemment.
+
+
+
+
+
+
+
 
