@@ -1,5 +1,11 @@
 Ce diagramme de classes fournit une vue structurée des principales entités du système et de leurs interactions. Il servira de base solide pour le développement du système de gestion de parking en assurant une modélisation claire des objets et de leurs relations.
+
+
+
 ![DiagrammeDeClassesParking](https://github.com/siwar142001/DEV2-2023/assets/72788299/71187599-696e-498c-b161-e7bd6e57a0df)
+
+
+
 # Explication des relations utilisées :
 ## Parking - Emplacement Relationship:
 
