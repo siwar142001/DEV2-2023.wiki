@@ -1,5 +1,5 @@
 
-![DiagrammeDeClassesParking](https://github.com/siwar142001/DEV2-2023/assets/72788299/71187599-696e-498c-b161-e7bd6e57a0df)
+![image](https://github.com/siwar142001/DEV2-2023/assets/72788299/fada6e2a-9f7c-4cd7-9154-3124b59bc25d)
 
 
 Le diagramme de classes ci-dessus représente les principales entités du système de gestion de parking et leurs interactions pour le projet "Park Mètre". Ces classes encapsulent les données et les fonctionnalités essentielles nécessaires à la réalisation du système. Voici une explication détaillée de chaque classe/relation :
