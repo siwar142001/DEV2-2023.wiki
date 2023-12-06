@@ -41,7 +41,6 @@ Un véhicule est associé à un seul parking. Si le parking est supprimé, le v�
 
 * taux d’occupation: Représente le pourcentage d'emplacements occupés dans le parking.
 
-* tarif: Définit le coût associé à la location d'une place de parking.
 
 ### Méthodes :
 
@@ -50,6 +49,8 @@ Un véhicule est associé à un seul parking. Si le parking est supprimé, le v�
 * réserver_place(): Gère le processus de réservation d'une place de parking.
 
 * effectuer_payement(): Gère le processus de paiement pour la location d'une place de parking.
+
+* Calculer_tarif(): gère la tarification de la location d'une place de parking.
 
 ## 2. Class Vehicule
 
@@ -61,26 +62,11 @@ Un véhicule est associé à un seul parking. Si le parking est supprimé, le v�
 
 ### Méthodes :
 
-* enregister_entrée(): Enregistre l'entrée d'un véhicule dans le parking.
+* enregister_date_entrée(): Enregistre l'entrée d'un véhicule dans le parking.
 
-* enregister_sorti(): Enregistre la sortie d'un véhicule du parking.
+* enregister_date_sorti(): Enregistre la sortie d'un véhicule du parking.
 
-## 3. Class Emplacement
-### Attributs :
-
-* numéro de place: Identifie de manière unique chaque emplacement de parking.
-
-* type d’emplacement: Spécifie le type de l'emplacement (handicapé ou non handicapé).
-
-* disponibilité: Un attribut de type booléen indiquant si l'emplacement est disponible ou non.
-
-### Méthodes :
-
-* occuper_place(): Marque l'emplacement comme occupé.
-
-* libérer_place(): Libère l'emplacement, le rendant disponible.
-
-## 4. Class Rapport
+## 3. Class Rapport
 
 ### Attributs :
 
@@ -93,6 +79,27 @@ Un véhicule est associé à un seul parking. Si le parking est supprimé, le v�
 * générer_rapport(): Génère un rapport en fonction des données actuelles du système.
 
 * consulter_rapport(): Permet de consulter les rapports générés précédemment.
+
+
+## 4. Class Emplacement
+### Attributs :
+
+* numéro de place: Identifie de manière unique chaque emplacement de parking.
+
+* disponibilité: Un attribut de type booléen indiquant si l'emplacement est disponible ou non.
+
+### Méthodes :
+
+* occuper_place(): Marque l'emplacement comme occupé.
+
+* libérer_place(): Libère l'emplacement, le rendant disponible.
+
+## 4. Class Emplacement_voiture 
+### Attributs :
+* type d’emplacement: Spécifie le type de l'emplacement (handicapé ou non handicapé).
+
+## 5. Class Emplacement_Moto
+
 
 
 
