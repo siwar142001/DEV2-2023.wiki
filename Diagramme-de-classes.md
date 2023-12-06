@@ -31,6 +31,23 @@ Un rapport peut être lié à plusieurs parkings, mais chaque parking a au plus 
 ### Description: 
 Un véhicule est associé à un seul parking. Si le parking est supprimé, le véhicule peut toujours exister indépendamment. La suppression du parking ne nécessite pas la suppression du véhicule.
 
+## Emplacement - Emplacement_voiture : 
+
+### Type:
+Généralisation (héritage) 
+
+### Description: 
+la class Emplacement_voiture est une classe fille qui hérite de la class Emplacement 
+
+## Emplacement - Emplacement_moto : 
+
+### Type:
+Généralisation (héritage) 
+
+### Description: 
+la class Emplacement_moto est une classe fille qui hérite de la class Emplacement 
+
+
 # Explication des classes utilisées : 
 
 ## 1. Class Parking
