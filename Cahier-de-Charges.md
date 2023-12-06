@@ -32,9 +32,14 @@ Designer Graphique : 2TL2-7
 ## 6. Demandes Fonctionnelles
 Le système devra inclure, mais sans s'y limiter, les fonctionnalités suivantes :
 1.	Le système doit permettre de répertorier et de gérer tous les emplacements de parking disponibles sur les 4 niveaux du parking. Le système doit fournir des informations sur la disponibilité de chaque emplacement, indiquant s'ils sont occupés ou disponibles.
-2.	Il doit permettre de définir et d'appliquer des tarifs de stationnement pour chaque emplacement de parking en fonction de différents critères, tels que la durée de stationnement, la période de la journée, les tarifs spéciaux, etc.
+2.	Il doit permettre de définir et d'appliquer des tarifs de stationnement pour chaque emplacement de parking en fonction de différents critères, tels que la durée de stationnement, la période de la journée, les tarifs spéciaux, etc. Le prix standard de location est le suivant :
+   * 2€ pour la première heure,
+   * 2.5€ par heure supplémentaire.
+   * Une option de location à la journée est également disponible au tarif forfaitaire de 48€. 
+Ces tarifs s'appliquent à tous les types de véhicules (voitures, motos, bateaux, remorques) et sont sujets à ajustement selon les critères mentionnés ci-dessus.
+
 3.	Il doit enregistrer et suivre le temps de stationnement pour chaque véhicule qui entre dans le parking et doit générer des tickets de stationnement avec des informations sur l'heure d'entrée et de sortie, ainsi que le coût total.
-4.	Les utilisateurs doivent avoir la possibilité de réserver des places de parking à l'avance via l'application ou sur place. Le système doit permettre de réserver des places spécifiques ou d'attribuer automatiquement des emplacements disponibles.
+4.	Les utilisateurs doivent avoir la possibilité de réserver des places de parking sur place. Le système doit permettre de réserver des places spécifiques ou d'attribuer automatiquement des emplacements disponibles.
 5.	Le système doit prendre en compte les emplacements réservés aux conducteurs handicapés conformément à la réglementation en vigueur. Ces emplacements doivent être clairement identifiés et gérés pour garantir l'accès aux personnes handicapées.
 6.	Il doit prendre en charge plusieurs modes de paiement, tels que espèces, cartes de crédit, applications mobiles, etc. et il doit aussi générer des reçus ou des confirmations de paiement pour les utilisateurs.
 7.	Le système doit mettre en place des contrôles d'accès pour garantir que seuls les véhicules autorisés peuvent entrer dans le parking. Cela peut inclure l'utilisation de barrières, de cartes d'accès, de codes QR, ou d'autres dispositifs de sécurité.
