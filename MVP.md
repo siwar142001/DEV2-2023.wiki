@@ -1,10 +1,5 @@
     import random
     import json
-    class Vehicles:
-        def __init__(self, vehicle_type, plate):
-            self._vehicle_type = vehicle_type
-            self._plate = plate
-
     class Parking:
         def __init__(self):
             """
