@@ -234,6 +234,27 @@
             else:
                 return(f"No vehicle at {self.levels[level]['type']}, spot {spot_number}")
 
+
+        def remove_vehicle_entry(self, level, spot_number):
+            """
+            Remove the entry of the vehicle from self.vehicle_entries.
+
+            Args:
+                level (int): The level from which the vehicle is leaving.
+                spot_number (int): The spot number from which the vehicle is leaving.
+
+            Returns:
+                str: A message indicating the removed vehicle.
+        """
+            for i, entry in enumerate(self.vehicle_entries):
+                if entry["level"] == level and entry.get("spot_number", None) == spot_number:
+                    removed_vehicle = self.vehicle_entries.pop(i)
+                    self.add_to_json()  # Update the JSON file
+                    return f"Vehicle removed: {removed_vehicle}"
+            return "Vehicle entry not found."
+
+
+
     def main():
         parking_lot = Parking()
 
